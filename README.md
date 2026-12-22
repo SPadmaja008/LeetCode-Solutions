@@ -4,6 +4,7 @@ My LeetCode problem-solving journey using C++.
 This repository contains my solutions as part of my coding practice and interview preparation.
 ## Language
 - C++
+- Java
 ## Topics
 - Arrays
 - Strings
